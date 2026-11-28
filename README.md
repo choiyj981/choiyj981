@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9FF&height=220&section=header&text=YoungJun%20Choi&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=JFlowWorks&descSize=22&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://raw.githubusercontent.com/choiyj981/choiyj981/main/cozy-banner.gif" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C9FF&center=true&vCenter=true&width=700&lines=ERP+Consultant;AI+Agent+Orchestrator;Automation+Builder" alt="타이핑" />
 
