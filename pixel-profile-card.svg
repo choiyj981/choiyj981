@@ -38,7 +38,7 @@
   <!-- Title & Role -->
   <text x="108" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#f5e6d3">JUN</text>
   <text x="166" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#d9a066">YoungJun Choi  ·  JFlowWorks</text>
-  <text x="108" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#c7b299">ERP Consultant  ×  AI Agent Orchestrator</text>
+  <text x="108" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#c7b299">ERP Developer  ×  AI Consultant</text>
 
   <!-- Status Pill (top right) -->
   <rect x="656" y="38" width="144" height="28" fill="#2b211c" stroke="#5c4436" stroke-width="2"/>
