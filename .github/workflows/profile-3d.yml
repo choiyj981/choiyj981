@@ -1,0 +1,28 @@
+name: 입체 잔디 만들기
+
+on:
+  schedule:
+    - cron: "30 15 * * *"     # 한국 시간 0시 30분. 뱀 일감(0시)과 겹치지 않게 비켜 둔다.
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 입체 잔디 그리기
+        uses: yoshi389111/github-profile-3d-contrib@0.7.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: 결과를 저장소에 올리기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib
+          git diff --staged --quiet || git commit -m "입체 잔디 새로 그림"
+          git push
