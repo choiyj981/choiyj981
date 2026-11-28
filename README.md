@@ -41,19 +41,7 @@ ERP10 인사·급여 구축과 전용 메뉴 개발, 그리고 그 일을 대신
 </td>
 <td width="50%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=choiyj981&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" width="100%" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 <img src="https://streak-stats.demolab.com?user=choiyj981&theme=tokyonight&hide_border=true&background=0D1117" width="100%" />
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=choiyj981&theme=tokyo-night&bg_color=0D1117&color=00C9FF&line=00C9FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </td>
 </tr>
