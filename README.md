@@ -32,20 +32,11 @@ ERP10 인사·급여 구축과 전용 메뉴 개발, 그리고 그 일을 대신
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=choiyj981&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117" width="100%" />
+<img src="https://streak-stats.demolab.com?user=choiyj981&theme=tokyonight&hide_border=true&background=0D1117" width="520" />
 
-</td>
-<td width="50%" valign="top">
-
-<img src="https://streak-stats.demolab.com?user=choiyj981&theme=tokyonight&hide_border=true&background=0D1117" width="100%" />
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
