@@ -23,7 +23,7 @@ jobs:
           github_token: ${{ secrets.PAT_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ff8c42&color_dots=#221c18,#2d6a4f,#40916c,#52b788,#74c69d
 
       - name: output 가지에 올리기
         uses: crazy-max/ghaction-github-pages@v4
