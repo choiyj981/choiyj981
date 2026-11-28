@@ -19,6 +19,8 @@ jobs:
         id: snake
         with:
           github_user_name: ${{ github.repository_owner }}
+          # 비공개 저장소 기여까지 세려면 사람 토큰이 있어야 한다. 기본 GITHUB_TOKEN 은 공개분만 본다.
+          github_token: ${{ secrets.PAT_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
