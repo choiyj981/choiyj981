@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" shape-rendering="crispEdges">
+  <!-- Background -->
+  <rect width="840" height="236" fill="#181311"/>
+  <!-- Outer Pixel Border (Gold/Wood) -->
+  <rect x="8" y="4" width="824" height="4" fill="#d9a066"/>
+  <rect x="8" y="228" width="824" height="4" fill="#d9a066"/>
+  <rect x="4" y="8" width="4" height="220" fill="#d9a066"/>
+  <rect x="832" y="8" width="4" height="220" fill="#d9a066"/>
+  <!-- Inner Pixel Shadow Border -->
+  <rect x="12" y="12" width="816" height="212" fill="#1f1815" stroke="#4a372d" stroke-width="2"/>
+
+  <!-- Corner Pixel Accents -->
+  <rect x="12" y="12" width="8" height="8" fill="#ff8c42"/>
+  <rect x="820" y="12" width="8" height="8" fill="#ff8c42"/>
+  <rect x="12" y="216" width="8" height="8" fill="#ff8c42"/>
+  <rect x="820" y="216" width="8" height="8" fill="#ff8c42"/>
+
+  <!-- Left Pixel Coffee Cup Icon (16x16 scaled 3x = 48x48 at x=36, y=38) -->
+  <g transform="translate(36, 34) scale(3)">
+    <!-- Steam -->
+    <rect x="5" y="1" width="1" height="2" fill="#e6ccb2" opacity="0.8"/>
+    <rect x="9" y="0" width="1" height="3" fill="#e6ccb2" opacity="0.8"/>
+    <rect x="12" y="1" width="1" height="2" fill="#e6ccb2" opacity="0.6"/>
+    <!-- Cup rim & body -->
+    <rect x="3" y="5" width="9" height="1" fill="#f5e6d3"/>
+    <rect x="3" y="6" width="9" height="7" fill="#d9a066"/>
+    <rect x="4" y="6" width="7" height="1" fill="#5c3a21"/>
+    <rect x="4" y="8" width="2" height="4" fill="#e6b88a"/>
+    <rect x="4" y="13" width="7" height="1" fill="#b07d4f"/>
+    <!-- Handle -->
+    <rect x="12" y="7" width="2" height="1" fill="#d9a066"/>
+    <rect x="13" y="8" width="1" height="3" fill="#d9a066"/>
+    <rect x="12" y="11" width="2" height="1" fill="#d9a066"/>
+    <!-- Saucer -->
+    <rect x="2" y="14" width="11" height="1" fill="#8c6239"/>
+  </g>
+
+  <!-- Title & Role -->
+  <text x="108" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#f5e6d3">JUN</text>
+  <text x="166" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#d9a066">YoungJun Choi  ·  JFlowWorks</text>
+  <text x="108" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#c7b299">ERP Consultant  ×  AI Agent Orchestrator</text>
+
+  <!-- Status Pill (top right) -->
+  <rect x="656" y="38" width="144" height="28" fill="#2b211c" stroke="#5c4436" stroke-width="2"/>
+  <rect x="668" y="48" width="8" height="8" fill="#70c173"/>
+  <text x="684" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#e6ccb2">CHALET ONLINE</text>
+
+  <!-- Pixel Divider -->
+  <rect x="36" y="102" width="768" height="2" fill="#3b2c25"/>
+
+  <!-- Quest / Current Focus -->
+  <rect x="36" y="120" width="68" height="22" fill="#ff8c42"/>
+  <text x="70" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#181311">QUEST</text>
+  <text x="118" y="136" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Apple SD Gothic Neo, sans-serif" font-size="14" fill="#f5e6d3">ERP10 인사·급여 구축 &amp; 실무를 대신 돌리는 AI 에이전트 오케스트레이션</text>
+
+  <!-- Pixel Tech Stack Tags -->
+  <rect x="36" y="162" width="68" height="22" fill="#8c6239"/>
+  <text x="70" y="177" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#f5e6d3">STACK</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="118" y="160" width="70" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="153" y="177" text-anchor="middle" fill="#f5e6d3">Python</text>
+
+    <rect x="198" y="160" width="96" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="246" y="177" text-anchor="middle" fill="#f5e6d3">TypeScript</text>
+
+    <rect x="304" y="160" width="66" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="337" y="177" text-anchor="middle" fill="#f5e6d3">React</text>
+
+    <rect x="380" y="160" width="92" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="426" y="177" text-anchor="middle" fill="#f5e6d3">LangGraph</text>
+
+    <rect x="482" y="160" width="94" height="26" fill="#261e1a" stroke="#ff8c42" stroke-width="1.5"/>
+    <text x="529" y="177" text-anchor="middle" fill="#ffb37a">AI Agents</text>
+
+    <rect x="586" y="160" width="84" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="628" y="177" text-anchor="middle" fill="#f5e6d3">ERP | HR</text>
+
+    <rect x="680" y="160" width="102" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="731" y="177" text-anchor="middle" fill="#f5e6d3">Automation</text>
+  </g>
+</svg>
