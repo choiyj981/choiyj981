@@ -34,7 +34,7 @@
   <!-- Title & Role -->
   <text x="108" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#f5e6d3">JUN</text>
   <text x="166" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#d9a066">YoungJun Choi  ·  JFlowWorks</text>
-  <text x="108" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#c7b299">ERP Developer  ×  AI Consultant</text>
+  <text x="108" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#c7b299">ERP Developer  →  AI Consultant</text>
 
   <!-- Status Pill (top right) -->
   <rect x="656" y="34" width="144" height="28" fill="#2b211c" stroke="#5c4436" stroke-width="2"/>
@@ -47,7 +47,7 @@
   <!-- Quest / Current Focus -->
   <rect x="36" y="114" width="68" height="22" fill="#ff8c42"/>
   <text x="70" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#181311">QUEST</text>
-  <text x="118" y="130" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Apple SD Gothic Neo, sans-serif" font-size="14" fill="#f5e6d3">ERP10 인사·급여 구축 &amp; 실무를 대신 돌리는 AI 에이전트 오케스트레이션</text>
+  <text x="118" y="130" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Apple SD Gothic Neo, sans-serif" font-size="14" fill="#f5e6d3">ERP10 인사·급여를 직접 개발하면서 AI 컨설팅으로 넓혀 가고 있습니다</text>
 
   <!-- Pixel Tech Stack Tags -->
   <rect x="36" y="152" width="68" height="22" fill="#8c6239"/>
