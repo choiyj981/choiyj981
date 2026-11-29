@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="354" viewBox="0 0 840 354" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="316" viewBox="0 0 840 316" shape-rendering="crispEdges">
   <!-- Background -->
-  <rect width="840" height="316" fill="#181311"/>
+  <rect width="840" height="278" fill="#181311"/>
   <!-- Outer Pixel Border (Gold/Wood) -->
   <rect x="8" y="4" width="824" height="4" fill="#d9a066"/>
-  <rect x="8" y="346" width="824" height="4" fill="#d9a066"/>
-  <rect x="4" y="8" width="4" height="300" fill="#d9a066"/>
-  <rect x="832" y="8" width="4" height="300" fill="#d9a066"/>
+  <rect x="8" y="308" width="824" height="4" fill="#d9a066"/>
+  <rect x="4" y="8" width="4" height="262" fill="#d9a066"/>
+  <rect x="832" y="8" width="4" height="262" fill="#d9a066"/>
   <!-- Inner Pixel Shadow Border -->
-  <rect x="12" y="12" width="816" height="292" fill="#1f1815" stroke="#4a372d" stroke-width="2"/>
+  <rect x="12" y="12" width="816" height="254" fill="#1f1815" stroke="#4a372d" stroke-width="2"/>
 
   <!-- Corner Pixel Accents -->
   <rect x="12" y="12" width="8" height="8" fill="#ff8c42"/>
   <rect x="820" y="12" width="8" height="8" fill="#ff8c42"/>
-  <rect x="12" y="334" width="8" height="8" fill="#ff8c42"/>
-  <rect x="820" y="334" width="8" height="8" fill="#ff8c42"/>
+  <rect x="12" y="296" width="8" height="8" fill="#ff8c42"/>
+  <rect x="820" y="296" width="8" height="8" fill="#ff8c42"/>
 
   <!-- Left Pixel Coffee Cup Icon (16x16 scaled 3x = 48x48 at x=36, y=34) -->
   <g transform="translate(36, 30) scale(3)">
@@ -74,47 +74,36 @@
     <text x="504" y="165" text-anchor="middle" fill="#f5e6d3">CI/CD</text>
   </g>
 
-  <rect x="36" y="188" width="92" height="22" fill="#8c6239"/>
-  <text x="82" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#f5e6d3">BACKGROUND</text>
+  <rect x="36" y="188" width="68" height="22" fill="#ff8c42"/>
+  <text x="70" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#181311">AI</text>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
-    <rect x="142" y="186" width="98" height="26" fill="#261e1a" stroke="#ff8c42" stroke-width="1.5"/>
-    <text x="191" y="203" text-anchor="middle" fill="#ffb37a">경영학 전공</text>
-    <rect x="249" y="186" width="98" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
-    <text x="298" y="203" text-anchor="middle" fill="#f5e6d3">비전공 전환</text>
-    <rect x="356" y="186" width="112" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
-    <text x="412" y="203" text-anchor="middle" fill="#f5e6d3">부트캠프 팀장</text>
-    <rect x="477" y="186" width="64" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
-    <text x="509" y="203" text-anchor="middle" fill="#f5e6d3">멘토링</text>
-    <rect x="550" y="186" width="58" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
-    <text x="579" y="203" text-anchor="middle" fill="#f5e6d3">4년차</text>
-  </g>
-
-  <rect x="36" y="226" width="68" height="22" fill="#ff8c42"/>
-  <text x="70" y="241" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#181311">AI</text>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
-    <rect x="118" y="224" width="180" height="26" fill="#261e1a" stroke="#ff8c42" stroke-width="1.5"/>
-    <text x="208" y="241" text-anchor="middle" fill="#ffb37a">에이전트 오케스트레이션</text>
-    <rect x="307" y="224" width="120" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
-    <text x="367" y="241" text-anchor="middle" fill="#f5e6d3">작업 분해·위임</text>
-    <rect x="436" y="224" width="119" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
-    <text x="496" y="241" text-anchor="middle" fill="#f5e6d3">자동 검증 설계</text>
+    <rect x="118" y="186" width="101" height="26" fill="#261e1a" stroke="#ff8c42" stroke-width="1.5"/>
+    <text x="168" y="203" text-anchor="middle" fill="#ffb37a">Multi-Agent</text>
+    <rect x="228" y="186" width="115" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="286" y="203" text-anchor="middle" fill="#f5e6d3">LLM Pipelines</text>
+    <rect x="352" y="186" width="115" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="410" y="203" text-anchor="middle" fill="#f5e6d3">Agent Tooling</text>
+    <rect x="476" y="186" width="129" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="540" y="203" text-anchor="middle" fill="#f5e6d3">Self-Hosted LLM</text>
+    <rect x="614" y="186" width="101" height="26" fill="#261e1a" stroke="#d9a066" stroke-width="1.5"/>
+    <text x="664" y="203" text-anchor="middle" fill="#f5e6d3">Prompt Eng.</text>
   </g>
 
   <!-- Pixel Divider 2 -->
-  <rect x="36" y="268" width="768" height="2" fill="#3b2c25"/>
+  <rect x="36" y="230" width="768" height="2" fill="#3b2c25"/>
 
   <!-- Integrated Pixel Stat Bar (3 clean boxes) -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <rect x="36" y="282" width="244" height="44" fill="#241c18" stroke="#4a372d" stroke-width="1.5"/>
-    <text x="54" y="300" font-size="11" fill="#d9a066">LAST YEAR</text>
-    <text x="54" y="318" font-size="15" font-weight="700" fill="#f5e6d3">1,655+ Contributions</text>
+    <rect x="36" y="244" width="244" height="44" fill="#241c18" stroke="#4a372d" stroke-width="1.5"/>
+    <text x="54" y="262" font-size="11" fill="#d9a066">LAST YEAR</text>
+    <text x="54" y="280" font-size="15" font-weight="700" fill="#f5e6d3">1,655+ Contributions</text>
 
-    <rect x="298" y="282" width="244" height="44" fill="#241c18" stroke="#4a372d" stroke-width="1.5"/>
-    <text x="316" y="300" font-size="11" fill="#d9a066">ARCHIVE LOG</text>
-    <text x="316" y="318" font-size="15" font-weight="700" fill="#ffb37a">728+ Active Days</text>
+    <rect x="298" y="244" width="244" height="44" fill="#241c18" stroke="#4a372d" stroke-width="1.5"/>
+    <text x="316" y="262" font-size="11" fill="#d9a066">ARCHIVE LOG</text>
+    <text x="316" y="280" font-size="15" font-weight="700" fill="#ffb37a">728+ Active Days</text>
 
-    <rect x="560" y="282" width="244" height="44" fill="#241c18" stroke="#4a372d" stroke-width="1.5"/>
-    <text x="578" y="300" font-size="11" fill="#d9a066">TIMELINE</text>
-    <text x="578" y="318" font-size="15" font-weight="700" fill="#f5e6d3">2023.01 – Present</text>
+    <rect x="560" y="244" width="244" height="44" fill="#241c18" stroke="#4a372d" stroke-width="1.5"/>
+    <text x="578" y="262" font-size="11" fill="#d9a066">TIMELINE</text>
+    <text x="578" y="280" font-size="15" font-weight="700" fill="#f5e6d3">2023.01 – Present</text>
   </g>
 </svg>
